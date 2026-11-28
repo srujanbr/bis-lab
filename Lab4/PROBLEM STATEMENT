@@ -1,0 +1,3 @@
+Accelerate discrete cellular automata(CA) and grid based parallel cell updates using bit-plane state encoding.Vectorization and temporal blocking to:
+1.reduce memory bandwidth and state-transition overhead across large 2D grids
+2.achieve high throughput parallel execution while preserving clean high level rule definations
